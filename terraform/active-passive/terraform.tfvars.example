@@ -1,0 +1,28 @@
+# terraform/active-passive/terraform.tfvars.example
+# Configuration for adding DR to EXISTING Databricks workspace
+
+# YOUR EXISTING WORKSPACE INFORMATION
+existing_workspace_name      = "my-existing-databricks-workspace"
+existing_resource_group_name = "my-existing-rg"
+
+# NEW DR INFRASTRUCTURE CONFIGURATION
+project_name = "mycompany-dr"  # Used for naming NEW resources only
+
+# DR WORKSPACE CONFIGURATION
+secondary_region = "West US"  # Choose region different from your existing workspace
+databricks_sku   = "premium"   # Match your existing workspace SKU if possible
+
+# NOTIFICATION SETTINGS
+dr_notification_email = "dataops@mycompany.com"
+
+# PROTECTION SETTINGS
+protect_existing_workspace = false  # Set to true if you want deletion protection on existing workspace
+
+# TAGS (applied only to NEW resources)
+common_tags = {
+  Environment = "Production"
+  Department  = "Data Engineering"
+  CostCenter  = "IT"
+  Project     = "Databricks-DR"
+  Owner       = "data-team@mycompany.com"
+}
