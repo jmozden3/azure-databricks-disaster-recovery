@@ -45,15 +45,6 @@ azure-databricks-disaster-recovery/
         └── README.md                       # Data sync setup guide (Unity Catalog required)
 ```
 
-## Getting Started
-
-### Prerequisites
-- Azure subscription with Databricks workspace permissions
-- **Unity Catalog enabled** in your Databricks workspace
-- Azure CLI installed and configured (`az login`)
-- Terraform >= 1.5.0 installed
-- Python 3.8+ (for automation scripts)
-
 ## Quick Start Guide
 
 ### Prerequisites
@@ -62,7 +53,8 @@ azure-databricks-disaster-recovery/
 - Terraform installed locally
 - Primary Databricks workspace already running
 - Azure CLI configured with appropriate permissions
-
+- Python 3.8+ (for automation scripts)
+  
 ### Step 1: Create Backup Infrastructure
 
 1. **Configure Terraform variables:**
